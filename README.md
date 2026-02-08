@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Tim 👋
 
-<!--
-**tvdw07/tvdw07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student in Germany with a strong focus on **Cyber Security** and secure software development.
 
-Here are some ideas to get you started:
+I’ve been programming since **2021**, and I enjoy building practical systems that combine performance, clean architecture, and security.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔐 Focus Areas
+
+- Cyber Security & Ethical Hacking  
+- Secure Backend Development  
+- Web Applications & Infrastructure  
+
+
+---
+
+## 🛠 Tech Stack
+
+- **Languages:** Python, Java, C++
+- **Backend:** Flask, Docker
+- **Frontend:** Bootstrap, basic HTML/CSS/JS
+- **Databases:** MySQL, PostgreSQL  
+- **Tools:** Git, Linux, Docker Compose  
+
+---
+
+## 🎯 Goals
+
+- Deepen my expertise in Cyber Security  
+- Build real-world security-focused software  
+- Gain experience through internships 
+
+---
+
+## 📫 Contact
+
+- Email: *tim.vonderweppen@web.de*
+
+Thanks for visiting!
